@@ -78,18 +78,5 @@
 
 ---
 
-##  GitHub Metrics
-
-<div align="center">
-  <table border="0" width="100%">
-    <tr>
-      <td width="50%" align="center">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ehsanfaiyazimilani&layout=compact&theme=tokyonight&hide_border=true&langs_count=50" alt="Top Languages" />
-      </td>
-    </tr>
-  </table>
-
-  <br>
-  
   <img src="https://raw.githubusercontent.com/mayhemantt/mayhemantt/Update/svg/Bottom.svg" alt="Wave" width="100%">
 </div>
