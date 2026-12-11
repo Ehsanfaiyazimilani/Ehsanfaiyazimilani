@@ -17,7 +17,7 @@
   <tr>
     <td width="50%" valign="top">
       <h3> About Me</h3>
-      I am a Software Engineer bridging the gap between high-performance backend code and bulletproof cloud infrastructure. <br><br>
+      I am a Software Engineer. <br><br>
       <b>Focus Areas:</b><br>
       - Distributed Microservices<br>
       - Cloud-Native Architectures<br>
